@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+.glow{background:radial-gradient(60% 55% at 50% 45%,rgba(115,115,115,.18),transparent 72%)}
+.dark .glow{background:radial-gradient(60% 55% at 50% 45%,rgba(255,255,255,.17),transparent 72%)}
+.track{animation:move 30s linear infinite}
+@keyframes move{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}}
